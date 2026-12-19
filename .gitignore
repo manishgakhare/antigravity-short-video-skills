@@ -1,0 +1,25 @@
+# Secrets & environment
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# Heavy media (link to YouTube/Instagram instead)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.mp3
+*.wav
+*.flac
+*.aac
+
+# Dependencies & temp outputs
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+snaps*/
+dist/
