@@ -1,4 +1,4 @@
-﻿# Antigravity Short Video Skills
+# Antigravity Short Video Skills
 
 > **Open-source AI short-form & long-form video production skills for Google Antigravity.**  
 > Used to build **82+ live YouTube Shorts & 16:9 explainer guides** on **[@dialysis2transplant](https://www.youtube.com/@dialysis2transplant)** with voiceover-synced GSAP motion graphics, Stickman B-roll, and high-CTR thumbnails.
