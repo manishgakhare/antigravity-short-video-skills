@@ -1,4 +1,4 @@
-﻿# Publish & SEO Checklist (Google + GitHub Searchable)
+# Publish & SEO Checklist (Google + GitHub Searchable)
 
 1. Go to https://github.com/new and create a **Public** repository named:
    **`antigravity-short-video-skills`**

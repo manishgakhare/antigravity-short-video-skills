@@ -9,6 +9,9 @@
 
 ---
 
+## Featured Viral Skill: Zack D Films–Style 3D Shorts
+- **[`zack-3d-short`](skills/zack-3d-short/SKILL.md)** — High-retention realistic 3D story Shorts built in **Blender** (no paid AI video!): human rigs, ARKit face keys, 12–15 fast cinematic cuts, denoised `-14 LUFS` narration & bold `9:16` captions.
+
 ## Featured Live Examples (Made With These Skills)
 
 - [Creatinine Report Kaise Padhein? | 5 Important Numbers (16:9 Guide)](https://www.youtube.com/watch?v=WkAZKCMXDvk)
@@ -47,4 +50,4 @@ Copy-Item -Recurse .\antigravity-short-video-skills\skills\* "$env:USERPROFILE\.
 - **Zero API keys**, zero `.env` files, and zero heavy `.mp4`/`.mp3` files.
 - **MIT License** — free to use, fork, and customize. **Star this repo** if it helps you create faster videos!
 
-> **Keywords:** `antigravity short video skill`, `google antigravity skills`, `youtube shorts automation`, `ai video workflow`, `hyperframes gsap template`, `hindi documentary shorts`, `high ctr thumbnail generator`, `dialysis2transplant`
+> **Keywords:** `antigravity short video skill`, `zack d films style 3d shorts`, `blender 3d youtube shorts`, `high retention shorts`, `google antigravity skills`, `youtube shorts automation`, `ai video workflow`, `hyperframes gsap template`, `hindi documentary shorts`, `high ctr thumbnail generator`, `dialysis2transplant`
