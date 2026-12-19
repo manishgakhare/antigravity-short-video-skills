@@ -3,245 +3,436 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Antigravity Short Video Skills — AI YouTube Shorts &amp; Explainer Pipeline (@dialysis2transplant)</title>
-    <meta name="description" content="Open-source Antigravity short video skills used to produce 82+ YouTube Shorts and 16:9 explainer guides on @dialysis2transplant — VO-synced GSAP motion graphics, Stickman B-roll, and high-CTR thumbnails." />
-    <meta name="keywords" content="antigravity short video skill, google antigravity skills, youtube shorts automation, hyperframes, gsap, hindi documentary shorts, high ctr thumbnail, ai video pipeline, dialysis2transplant" />
-    <meta property="og:title" content="Antigravity Short Video Skills — 82+ Live Example Videos" />
-    <meta property="og:description" content="Step-by-step AI SKILL.md workflows, copy-paste prompts, and 82 live YouTube Shorts &amp; long-form videos made with Google Antigravity." />
+    <title>Antigravity Short Video Skills — Illustrated Print Series &amp; Live Video Archive</title>
+    <meta name="description" content="Open-source Antigravity short video skills &amp; 82 live YouTube Long Videos and Shorts across Health, Finance, AI/Tech, VFX, Music &amp; Life by @dialysis2transplant." />
+    <meta name="keywords" content="antigravity short video skill, google antigravity skills, youtube shorts automation, hyperframes, gsap, hindi documentary shorts, high ctr thumbnail, dialysis2transplant" />
+    <meta property="og:title" content="Antigravity Short Video Skills — Print Series Archive" />
+    <meta property="og:description" content="Illustrated print-series showcase of reusable AI SKILL.md workflows + 82 real Long Videos &amp; Shorts." />
     <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareSourceCode",
         "name": "Antigravity Short Video Skills",
-        "description": "Open-source SKILL.md workflows for Google Antigravity to build YouTube Shorts, Instagram Reels, and 16:9 explainer videos with HyperFrames and voiceover-synced motion graphics.",
+        "description": "Open-source SKILL.md workflows for Google Antigravity to build YouTube Shorts, Instagram Reels, and 16:9 explainer videos.",
         "programmingLanguage": ["HTML", "CSS", "JavaScript", "Markdown"],
-        "keywords": "antigravity short video skill, youtube shorts automation, hyperframes, gsap, hindi shorts",
-        "sameAs": ["https://www.youtube.com/@dialysis2transplant"]
+        "sameAs": [
+          "https://www.youtube.com/@dialysis2transplant",
+          "https://www.instagram.com/dialysis2transplant/"
+        ]
       }
     </script>
     <style>
-      * { box-sizing: border-box; margin: 0; padding: 0; }
       :root {
-        --bg: #070b14;
-        --card: rgba(15, 23, 42, 0.88);
-        --border: rgba(148, 163, 184, 0.24);
-        --text: #f8fafc;
-        --muted: #cbd5e1;
-        --emerald: #34d399;
-        --gold: #facc15;
-        --coral: #fb7185;
-        --cyan: #38bdf8;
+        --paper: #f4eee2;
+        --paper-alt: #ebe3d3;
+        --ink: #171512;
+        --ink-soft: #4a453c;
+        --accent: #d9461f;
+        --card-bg: #fbf8f1;
+        --shadow: 5px 5px 0px #171512;
       }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
       body {
-        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-        background: radial-gradient(circle at 18% 0%, #172554 0%, #0b1120 46%, var(--bg) 100%);
-        color: var(--text); line-height: 1.55; min-height: 100vh;
+        background: var(--paper);
+        background-image:
+          radial-gradient(rgba(23, 21, 18, 0.055) 1px, transparent 1px);
+        background-size: 20px 20px;
+        color: var(--ink);
+        font-family: "Space Grotesk", system-ui, sans-serif;
+        line-height: 1.5;
+        min-height: 100vh;
       }
-      .wrap { max-width: 1120px; margin: 0 auto; padding: 44px 20px 80px; }
-      .badge {
-        display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
-        background: rgba(250, 204, 21, 0.14); border: 1px solid rgba(250, 204, 21, 0.45);
-        color: #fde047; font-size: 12px; font-weight: 800; letter-spacing: 0.9px; text-transform: uppercase;
-      }
-      h1 { font-size: clamp(32px, 5vw, 54px); font-weight: 900; line-height: 1.08; margin: 16px 0 12px; }
-      h1 span { color: var(--emerald); }
-      .lead { font-size: 17px; color: var(--muted); max-width: 760px; }
-      .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 32px; }
-      .btn {
-        text-decoration: none; font-weight: 800; padding: 11px 20px; border-radius: 12px;
-        font-size: 14px; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; border: none;
-      }
-      .btn-yt { background: #dc2626; color: #fff; }
-      .btn-main { background: #10b981; color: #052e16; }
-      .btn-alt { background: #1e293b; color: #f8fafc; border: 1px solid #334155; }
 
-      .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 28px; }
-      .stat { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px 18px; }
-      .stat-num { font-size: 28px; font-weight: 900; color: var(--gold); line-height: 1.1; }
-      .stat-lbl { font-size: 13px; color: var(--muted); margin-top: 2px; }
+      /* TOP EDITORIAL MASTHEAD */
+      .masthead {
+        border-bottom: 2.5px solid var(--ink);
+        background: var(--card-bg);
+        position: sticky; top: 0; z-index: 50;
+      }
+      .masthead-inner {
+        max-width: 1320px; margin: 0 auto; padding: 14px 24px;
+        display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+      }
+      .brand {
+        display: flex; align-items: baseline; gap: 12px; text-decoration: none; color: var(--ink);
+      }
+      .brand-title {
+        font-family: "Fraunces", Georgia, serif; font-weight: 900; font-size: 24px; letter-spacing: -0.5px;
+      }
+      .brand-tag {
+        font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px;
+        padding: 3px 8px; border: 1.5px solid var(--ink); border-radius: 999px; background: #fde047;
+      }
+      .social-links { display: flex; flex-wrap: wrap; gap: 8px; }
+      .soc-btn {
+        text-decoration: none; font-size: 13px; font-weight: 700; padding: 7px 14px;
+        border: 2px solid var(--ink); border-radius: 999px; color: var(--ink); background: #fff;
+        box-shadow: 2px 2px 0 var(--ink); transition: transform 0.12s ease;
+      }
+      .soc-btn:hover { transform: translate(-1px, -1px); }
+      .soc-yt { background: #dc2626; color: #fff; }
+      .soc-ig { background: #e1306c; color: #fff; }
+      .soc-gh { background: var(--ink); color: #fff; }
+
+      /* HERO */
+      .wrap { max-width: 1320px; margin: 0 auto; padding: 34px 24px 72px; }
+      .hero {
+        display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 28px; align-items: end;
+        padding-bottom: 28px; border-bottom: 2px solid var(--ink); margin-bottom: 24px;
+      }
+      @media (max-width: 820px) { .hero { grid-template-columns: 1fr; } }
+      .eyebrow {
+        font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase;
+        color: var(--accent); margin-bottom: 10px;
+      }
+      h1 {
+        font-family: "Fraunces", Georgia, serif;
+        font-size: clamp(38px, 6vw, 68px); font-weight: 900; line-height: 0.98; letter-spacing: -1.5px;
+      }
+      .lead { font-size: 17px; color: var(--ink-soft); margin-top: 14px; max-width: 660px; }
+      .edition-box {
+        background: var(--card-bg); border: 2px solid var(--ink); border-radius: 16px;
+        padding: 18px 20px; box-shadow: var(--shadow);
+        display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; text-align: center;
+      }
+      .ed-num { font-family: "Fraunces", serif; font-size: 32px; font-weight: 900; line-height: 1.05; }
+      .ed-lbl { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ink-soft); }
 
       /* TABS */
-      .tabs { display: flex; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid var(--border); padding-bottom: 12px; margin-bottom: 24px; }
-      .tab-btn {
-        padding: 10px 18px; border-radius: 10px; font-size: 14px; font-weight: 800;
-        background: rgba(30, 41, 59, 0.7); color: var(--muted); border: 1px solid var(--border); cursor: pointer;
+      .tabs {
+        display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px;
       }
-      .tab-btn.active { background: #10b981; color: #052e16; border-color: #10b981; }
+      .tab-btn {
+        padding: 11px 20px; border: 2px solid var(--ink); border-radius: 999px;
+        background: var(--card-bg); color: var(--ink); font-family: inherit;
+        font-size: 14px; font-weight: 700; cursor: pointer;
+        box-shadow: 3px 3px 0 var(--ink); transition: transform 0.12s ease, background 0.12s ease;
+      }
+      .tab-btn:hover { transform: translate(-1px, -1px); }
+      .tab-btn.active { background: var(--ink); color: #fde047; }
       .tab-panel { display: none; }
       .tab-panel.active { display: block; }
 
-      /* PIPELINE */
-      .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px; margin-bottom: 22px; }
-      .step { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; }
-      .step-num { font-size: 12px; font-weight: 900; color: var(--cyan); letter-spacing: 1px; text-transform: uppercase; }
-      .step h3 { font-size: 18px; margin: 4px 0 6px; color: var(--gold); }
-      .step p { font-size: 14px; color: var(--muted); }
-      .step a { color: var(--emerald); font-size: 13px; font-weight: 700; text-decoration: none; display: inline-block; margin-top: 10px; }
-
-      .prompt-box {
-        background: #020617; border: 1px solid rgba(52, 211, 153, 0.38); border-radius: 14px;
-        padding: 16px 18px; margin-top: 14px; position: relative;
+      /* SECTION BAR + HORIZONTAL SCROLL CONTROLS */
+      .shelf-head {
+        display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+        gap: 12px; margin-bottom: 14px;
       }
-      .prompt-box pre {
-        white-space: pre-wrap; font-family: ui-monospace, Consolas, monospace; font-size: 13px; color: #e2e8f0;
+      .shelf-title {
+        font-family: "Fraunces", Georgia, serif; font-size: 28px; font-weight: 900;
       }
-      .copy-btn {
-        position: absolute; top: 10px; right: 10px; padding: 5px 11px; border-radius: 8px;
-        background: #10b981; color: #052e16; font-size: 12px; font-weight: 800; border: none; cursor: pointer;
+      .scroll-btns { display: flex; gap: 8px; }
+      .sc-btn {
+        width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--ink);
+        background: var(--card-bg); font-size: 18px; font-weight: 900; cursor: pointer;
+        box-shadow: 2px 2px 0 var(--ink);
       }
 
-      /* VIDEO GALLERY */
-      .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+      /* HORIZONTAL PRINT SERIES STRIP */
+      .h-scroll {
+        display: flex; gap: 20px; overflow-x: auto; padding: 6px 4px 20px;
+        scroll-snap-type: x mandatory; scrollbar-width: thin;
+        scrollbar-color: var(--ink) var(--paper-alt);
+      }
+      .print-card {
+        flex: 0 0 340px; scroll-snap-align: start;
+        background: var(--card-bg); border: 2.5px solid var(--ink); border-radius: 18px;
+        overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column;
+        text-decoration: none; color: inherit; transition: transform 0.15s ease;
+      }
+      .print-card:hover { transform: translate(-2px, -3px); }
+      .print-short { flex: 0 0 265px; }
+      .plate-art {
+        padding: 20px; border-bottom: 2px solid var(--ink);
+        display: flex; flex-direction: column; justify-content: space-between; min-height: 150px;
+      }
+      .plate-no {
+        font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+        display: inline-block; width: fit-content; padding: 3px 9px;
+        border: 1.5px solid var(--ink); border-radius: 999px; background: #fff;
+      }
+      .plate-title {
+        font-family: "Fraunces", serif; font-size: 26px; font-weight: 900; line-height: 1.1; margin-top: 16px;
+      }
+      .plate-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+      .plate-body p { font-size: 14px; color: var(--ink-soft); }
+      .plate-link {
+        margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 700;
+        color: var(--accent); text-decoration: none;
+      }
+
+      /* VIDEO THUMBNAILS */
+      .thumb-wrap { position: relative; border-bottom: 2px solid var(--ink); background: #111; }
+      .thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+      .thumb-num {
+        position: absolute; top: 10px; left: 10px;
+        font-size: 11px; font-weight: 800; letter-spacing: 0.8px;
+        padding: 3px 8px; border-radius: 999px; background: var(--paper); color: var(--ink);
+        border: 1.5px solid var(--ink);
+      }
+      .topic-pill {
+        display: inline-block; width: fit-content; font-size: 11px; font-weight: 700;
+        padding: 3px 10px; border-radius: 999px; color: #fff; border: 1.5px solid var(--ink);
+      }
+      .vid-title { font-size: 15px; font-weight: 700; line-height: 1.32; color: var(--ink); }
+      .vid-about { font-size: 12.5px; color: var(--ink-soft); }
+
+      /* FILTERS + GRID */
+      .filters {
+        display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 18px;
+      }
       .filters input, .filters select {
-        background: #0f172a; color: #f8fafc; border: 1px solid var(--border);
-        border-radius: 10px; padding: 10px 14px; font-size: 14px;
+        font-family: inherit; font-size: 14px; font-weight: 500;
+        padding: 10px 14px; border: 2px solid var(--ink); border-radius: 12px;
+        background: var(--card-bg); color: var(--ink); box-shadow: 2px 2px 0 var(--ink);
       }
       .filters input { flex: 1; min-width: 220px; }
-      .vid-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
-      .vid-card {
-        background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-        overflow: hidden; display: flex; flex-direction: column; transition: transform 0.15s ease, border-color 0.15s ease;
-        text-decoration: none; color: inherit;
+      .chip-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+      .cat-chip {
+        padding: 6px 13px; border: 1.5px solid var(--ink); border-radius: 999px;
+        background: var(--card-bg); font-size: 12.5px; font-weight: 700; cursor: pointer;
       }
-      .vid-card:hover { transform: translateY(-2px); border-color: var(--emerald); }
-      .thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #0f172a; display: block; }
-      .vid-body { padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-      .vid-tags { display: flex; gap: 6px; flex-wrap: wrap; }
-      .pill {
-        font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px;
-        background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.35);
+      .cat-chip.active { color: #fff; background: var(--ink); }
+
+      .vid-grid {
+        display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px;
       }
-      .pill-long { background: rgba(250, 204, 21, 0.16); color: #fde047; border-color: rgba(250, 204, 21, 0.4); }
-      .vid-title { font-size: 14px; font-weight: 700; color: #f1f5f9; line-height: 1.35; }
-      .vid-meta { font-size: 12px; color: #94a3b8; margin-top: auto; }
+      .vid-grid .print-card { flex: none; width: 100%; }
+
+      /* PROMPT BOX */
+      .prompt-box {
+        margin-top: 22px; background: #171512; color: #f8fafc;
+        border: 2.5px solid var(--ink); border-radius: 16px; padding: 20px 22px;
+        box-shadow: var(--shadow); position: relative;
+      }
+      .prompt-box pre {
+        white-space: pre-wrap; font-family: ui-monospace, Consolas, monospace; font-size: 13.5px; padding-right: 90px;
+      }
+      .copy-btn {
+        position: absolute; top: 14px; right: 14px; padding: 7px 14px;
+        border-radius: 999px; border: 1.5px solid #171512; background: #fde047; color: #171512;
+        font-size: 12px; font-weight: 800; cursor: pointer;
+      }
+
+      /* INSTALL GRID */
+      .install-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+      .inst-card {
+        background: var(--card-bg); border: 2.5px solid var(--ink); border-radius: 18px;
+        padding: 20px; box-shadow: var(--shadow);
+      }
+      .inst-card h3 { font-family: "Fraunces", serif; font-size: 22px; margin: 6px 0 8px; }
 
       footer {
-        margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border);
-        font-size: 13px; color: #94a3b8; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+        margin-top: 46px; padding-top: 20px; border-top: 2.5px solid var(--ink);
+        display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+        font-size: 13.5px; font-weight: 600; color: var(--ink-soft);
       }
+      footer a { color: var(--ink); }
     </style>
   </head>
   <body>
-    <div class="wrap">
-      <div class="badge">Open-Source · Google Antigravity Short Video Skills</div>
-      <h1>Antigravity <span>Short Video Skills</span></h1>
-      <p class="lead">Reusable <code>SKILL.md</code> workflows used to produce <strong>82+ YouTube Shorts &amp; 16:9 explainer guides</strong> on <strong>@dialysis2transplant</strong> — with voiceover-synced GSAP motion graphics, unique Stickman B-roll, and bold high-CTR thumbnails.</p>
-
-      <div class="actions">
-        <a class="btn btn-yt" href="https://www.youtube.com/@dialysis2transplant" target="_blank" rel="noopener">&#9654; Watch @dialysis2transplant</a>
-        <a class="btn btn-main" href="https://github.com/manishgakhare/antigravity-short-video-skills" target="_blank" rel="noopener">&#9733; Star on GitHub</a>
-        <a class="btn btn-alt" href="#videos" onclick="openTab('videos'); return false;">Browse All 82 Videos</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <a class="brand" href="#">
+          <span class="brand-title">Antigravity Short Video</span>
+          <span class="brand-tag">Print Series · Vol. 01</span>
+        </a>
+        <div class="social-links">
+          <a class="soc-btn soc-yt" href="https://www.youtube.com/@dialysis2transplant" target="_blank" rel="noopener">&#9654; YouTube</a>
+          <a class="soc-btn soc-ig" href="https://www.instagram.com/dialysis2transplant/" target="_blank" rel="noopener">&#128248; Instagram</a>
+          <a class="soc-btn soc-gh" href="https://github.com/manishgakhare/antigravity-short-video-skills" target="_blank" rel="noopener">&#9733; GitHub</a>
+        </div>
       </div>
+    </header>
 
-      <div class="stats">
-        <div class="stat"><div class="stat-num" id="stat-total">82</div><div class="stat-lbl">Live YouTube Videos &amp; Shorts</div></div>
-        <div class="stat"><div class="stat-num" id="stat-long">13</div><div class="stat-lbl">Long-Form Explainer Guides</div></div>
-        <div class="stat"><div class="stat-num" id="stat-short">69</div><div class="stat-lbl">Vertical 9:16 Shorts</div></div>
-        <div class="stat"><div class="stat-num">3</div><div class="stat-lbl">Reusable SKILL.md Packs</div></div>
-      </div>
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Illustrated Print Series · AI Video Workflow Archive</div>
+          <h1>Skills, Long Guides &amp; Shorts — All in One Place.</h1>
+          <p class="lead">Open-source <strong>Google Antigravity</strong> <code>SKILL.md</code> playbooks behind <strong>82 real videos</strong> spanning Kidney Reports, Dialysis Care, Transplant, Finance, AI/Tech, VFX, Music &amp; Life.</p>
+        </div>
+        <div class="edition-box">
+          <div><div class="ed-num" id="stat-long">13</div><div class="ed-lbl">Long Guides</div></div>
+          <div><div class="ed-num" id="stat-short">69</div><div class="ed-lbl">Shorts</div></div>
+          <div><div class="ed-num">03</div><div class="ed-lbl">Core Skills</div></div>
+        </div>
+      </section>
 
-      <div class="tabs">
-        <button class="tab-btn active" data-tab="skills" onclick="openTab('skills')">1. Skills &amp; How It Works</button>
-        <button class="tab-btn" data-tab="videos" onclick="openTab('videos')">2. Live Video Showcase (82)</button>
-        <button class="tab-btn" data-tab="install" onclick="openTab('install')">3. Install in 60 Seconds</button>
-      </div>
+      <nav class="tabs" aria-label="Primary sections">
+        <button class="tab-btn active" data-tab="skills" onclick="openTab('skills')">01 · Skills Series</button>
+        <button class="tab-btn" data-tab="long" onclick="openTab('long')">02 · Long Videos (<span id="tab-long-n">13</span>)</button>
+        <button class="tab-btn" data-tab="shorts" onclick="openTab('shorts')">03 · Shorts (<span id="tab-short-n">69</span>)</button>
+        <button class="tab-btn" data-tab="install" onclick="openTab('install')">04 · Install &amp; Links</button>
+      </nav>
 
-      <!-- TAB 1: SKILLS & PIPELINE -->
+      <!-- TAB 1: SKILLS SERIES (HORIZONTAL SCROLL) -->
       <section id="tab-skills" class="tab-panel active">
-        <div class="steps">
-          <div class="step">
-            <div class="step-num">Step 01 · Audio Foundation</div>
-            <h3>Clean Denoised Voiceover</h3>
-            <p>Generate Hindi/English narration and apply <code>highpass=80,afftdn,loudnorm=-14 LUFS</code> for crisp, zero-hiss studio audio with <code>word_alignment.json</code>.</p>
+        <div class="shelf-head">
+          <h2 class="shelf-title">Scroll the Production Series &rarr;</h2>
+          <div class="scroll-btns">
+            <button class="sc-btn" onclick="scrollShelf('skills-shelf', -360)" aria-label="Scroll left">&larr;</button>
+            <button class="sc-btn" onclick="scrollShelf('skills-shelf', 360)" aria-label="Scroll right">&rarr;</button>
           </div>
-          <div class="step">
-            <div class="step-num">Step 02 · Motion &amp; Sync</div>
-            <h3>vo-sync-highlights</h3>
-            <p>Maps narrator word timestamps to GSAP typewriter reveals, crisp underlines cleanly below text, and active box highlights with zero overflow.</p>
-            <a href="skills/vo-sync-highlights/SKILL.md">Read SKILL.md &rarr;</a>
-          </div>
-          <div class="step">
-            <div class="step-num">Step 03 · Full Composition</div>
-            <h3>hindi-docu-shorts</h3>
-            <p>Dark medical editorial plates, labeled right-side data badges (zero blank circles), locked Stickman PiP B-roll cards, and mandatory <code>ffprobe</code> + contact-sheet QA.</p>
-            <a href="skills/hindi-docu-shorts/SKILL.md">Read SKILL.md &rarr;</a>
-          </div>
-          <div class="step">
-            <div class="step-num">Step 04 · Click-Through Rate</div>
-            <h3>stickman-thumbnail-kit</h3>
-            <p>Creates bold 16:9 &amp; 9:16 thumbnails with crimson-black brick, glowing yellow circle, white-outlined 3D Stickman cutout, and heavy-stroked mobile-readable headlines.</p>
-            <a href="skills/stickman-thumbnail-kit/SKILL.md">Read SKILL.md &rarr;</a>
-          </div>
+        </div>
+        <div id="skills-shelf" class="h-scroll">
+          <article class="print-card">
+            <div class="plate-art" style="background:#d1fae5;">
+              <span class="plate-no">PLATE 01 · AUDIO</span>
+              <div class="plate-title">Clean Denoised Voiceover</div>
+            </div>
+            <div class="plate-body">
+              <p>Crisp Hindi/English narration filtered with <code>highpass=80, afftdn, loudnorm=-14 LUFS</code> plus exact <code>word_alignment.json</code> timings.</p>
+              <span class="plate-link">Foundation Step · Zero Hiss</span>
+            </div>
+          </article>
+          <a class="print-card" href="skills/vo-sync-highlights/SKILL.md">
+            <div class="plate-art" style="background:#fef08a;">
+              <span class="plate-no">PLATE 02 · SYNC</span>
+              <div class="plate-title">vo-sync-highlights</div>
+            </div>
+            <div class="plate-body">
+              <p>Turns narrator word timestamps into GSAP typewriter title reveals, crisp bottom underlines, and active box highlights with zero overflow.</p>
+              <span class="plate-link">Open SKILL.md &rarr;</span>
+            </div>
+          </a>
+          <a class="print-card" href="skills/hindi-docu-shorts/SKILL.md">
+            <div class="plate-art" style="background:#bae6fd;">
+              <span class="plate-no">PLATE 03 · VIDEO</span>
+              <div class="plate-title">hindi-docu-shorts</div>
+            </div>
+            <div class="plate-body">
+              <p>Dark editorial illustrations, real labeled data badges (no blank circles), locked Stickman PiP B-roll, and mandatory contact-sheet QA.</p>
+              <span class="plate-link">Open SKILL.md &rarr;</span>
+            </div>
+          </a>
+          <a class="print-card" href="skills/stickman-thumbnail-kit/SKILL.md">
+            <div class="plate-art" style="background:#fecdd3;">
+              <span class="plate-no">PLATE 04 · CTR</span>
+              <div class="plate-title">stickman-thumbnail-kit</div>
+            </div>
+            <div class="plate-body">
+              <p>High-CTR 16:9 &amp; 9:16 viral thumbnails: crimson brick wall, glowing yellow circle, white-outlined 3D Stickman cutout &amp; bold Hindi headlines.</p>
+              <span class="plate-link">Open SKILL.md &rarr;</span>
+            </div>
+          </a>
+          <article class="print-card">
+            <div class="plate-art" style="background:#ddd6fe;">
+              <span class="plate-no">PLATE 05 · UPLOAD</span>
+              <div class="plate-title">SEO &amp; Chapters Pack</div>
+            </div>
+            <div class="plate-body">
+              <p>Generates YouTube chapters, searchable tags, pinned comment, and short keyword-rich Instagram Reels captions ready to paste.</p>
+              <span class="plate-link">Built for YouTube &amp; Reels</span>
+            </div>
+          </article>
         </div>
 
         <div class="prompt-box">
-          <button class="copy-btn" onclick="copyText('p1', this)">Copy Prompt</button>
-          <pre id="p1">Use hindi-docu-shorts, vo-sync-highlights, and stickman-thumbnail-kit to create a 3-minute 16:9 explainer video on "&lt;YOUR TOPIC&gt;" with denoised voiceover, labeled data badges, unique Stickman B-roll PiPs, word-synced highlights, and matching 16:9 + 9:16 thumbnails.</pre>
+          <button class="copy-btn" onclick="copyText('prompt-main', this)">Copy Prompt</button>
+          <pre id="prompt-main">Use hindi-docu-shorts, vo-sync-highlights, and stickman-thumbnail-kit to create a 3-minute 16:9 explainer video on "&lt;YOUR TOPIC&gt;" with denoised voiceover, labeled data badges, unique Stickman B-roll PiPs, word-synced highlights, and matching 16:9 + 9:16 thumbnails.</pre>
         </div>
       </section>
 
-      <!-- TAB 2: LIVE VIDEO SHOWCASE -->
-      <section id="tab-videos" class="tab-panel">
+      <!-- TAB 2: LONG VIDEOS (SEPARATE TAB) -->
+      <section id="tab-long" class="tab-panel">
+        <div class="shelf-head">
+          <h2 class="shelf-title">Featured Long Videos (Horizontal Scroll)</h2>
+          <div class="scroll-btns">
+            <button class="sc-btn" onclick="scrollShelf('long-shelf', -360)" aria-label="Scroll left">&larr;</button>
+            <button class="sc-btn" onclick="scrollShelf('long-shelf', 360)" aria-label="Scroll right">&rarr;</button>
+          </div>
+        </div>
+        <div id="long-shelf" class="h-scroll"></div>
+
         <div class="filters">
-          <input id="search" type="search" placeholder="Search 82 videos: creatinine, eGFR, dialysis, fistula, transplant..." oninput="renderVideos()" />
-          <select id="typeFilter" onchange="renderVideos()">
-            <option value="ALL">All Formats</option>
-            <option value="Long Video">Long Videos (16:9)</option>
-            <option value="Short">Shorts (9:16)</option>
-          </select>
-          <select id="catFilter" onchange="renderVideos()">
-            <option value="ALL">All Topics</option>
-            <option value="Lab Reports & Tests">Lab Reports &amp; Tests</option>
-            <option value="Dialysis Care">Dialysis Care</option>
-            <option value="Diet & Nutrition">Diet &amp; Nutrition</option>
-            <option value="Transplant">Transplant</option>
-            <option value="Kidney Awareness">Kidney Awareness</option>
-          </select>
+          <input id="long-search" type="search" placeholder="Search long videos (creatinine, dialysis, salary, poverty, marathi rap...)" oninput="renderLong()" />
         </div>
-        <div id="vid-grid" class="vid-grid"></div>
+        <div id="long-chips" class="chip-bar"></div>
+        <div id="long-grid" class="vid-grid"></div>
       </section>
 
-      <!-- TAB 3: INSTALL -->
+      <!-- TAB 3: SHORTS (SEPARATE TAB) -->
+      <section id="tab-shorts" class="tab-panel">
+        <div class="shelf-head">
+          <h2 class="shelf-title">Latest Shorts Filmstrip &rarr;</h2>
+          <div class="scroll-btns">
+            <button class="sc-btn" onclick="scrollShelf('short-shelf', -320)" aria-label="Scroll left">&larr;</button>
+            <button class="sc-btn" onclick="scrollShelf('short-shelf', 320)" aria-label="Scroll right">&rarr;</button>
+          </div>
+        </div>
+        <div id="short-shelf" class="h-scroll"></div>
+
+        <div class="filters">
+          <input id="short-search" type="search" placeholder="Search 69 Shorts by real topic (transplant, AI, Gemini, Dhoni, Diwali, fistula...)" oninput="renderShorts()" />
+        </div>
+        <div id="short-chips" class="chip-bar"></div>
+        <div id="short-grid" class="vid-grid"></div>
+      </section>
+
+      <!-- TAB 4: INSTALL & LINKS -->
       <section id="tab-install" class="tab-panel">
-        <div class="step">
-          <div class="step-num">Step 1 · Clone Repo</div>
-          <div class="prompt-box">
-            <button class="copy-btn" onclick="copyText('cmd1', this)">Copy</button>
-            <pre id="cmd1">git clone https://github.com/manishgakhare/antigravity-short-video-skills.git</pre>
+        <div class="install-grid">
+          <div class="inst-card">
+            <span class="plate-no">STEP 01</span>
+            <h3>Clone the Repo</h3>
+            <p>Download the lightweight skill playbooks (zero heavy MP4s or API keys).</p>
+            <div class="prompt-box" style="margin-top:12px;">
+              <button class="copy-btn" onclick="copyText('c1', this)">Copy</button>
+              <pre id="c1">git clone https://github.com/manishgakhare/antigravity-short-video-skills.git</pre>
+            </div>
           </div>
-        </div>
-        <div class="step" style="margin-top:14px;">
-          <div class="step-num">Step 2 · Copy Skills Into Antigravity</div>
-          <p>Copy any folder from <code>skills/</code> into <code>~/.gemini/config/skills/</code> (on Windows: <code>C:\Users\&lt;YOU&gt;\.gemini\config\skills\</code>).</p>
-          <div class="prompt-box">
-            <button class="copy-btn" onclick="copyText('cmd2', this)">Copy</button>
-            <pre id="cmd2">Copy-Item -Recurse .\antigravity-short-video-skills\skills\* "$env:USERPROFILE\.gemini\config\skills\" -Force</pre>
+          <div class="inst-card">
+            <span class="plate-no">STEP 02</span>
+            <h3>Install Into Antigravity</h3>
+            <p>Copy any skill folder into your local <code>~/.gemini/config/skills/</code> directory.</p>
+            <div class="prompt-box" style="margin-top:12px;">
+              <button class="copy-btn" onclick="copyText('c2', this)">Copy</button>
+              <pre id="c2">Copy-Item -Recurse .\antigravity-short-video-skills\skills\* "$env:USERPROFILE\.gemini\config\skills\" -Force</pre>
+            </div>
           </div>
-        </div>
-        <div class="step" style="margin-top:14px;">
-          <div class="step-num">Step 3 · Security &amp; Bring Your Own Keys</div>
-          <p>This repo contains <strong>zero API keys</strong>, zero <code>.env</code> files, and zero heavy MP4s. Configure your own ElevenLabs / Gemini / HyperFrames environment locally.</p>
+          <div class="inst-card">
+            <span class="plate-no">STEP 03</span>
+            <h3>Watch &amp; Connect</h3>
+            <p>Follow the creator behind these workflows across YouTube, Instagram &amp; GitHub.</p>
+            <div style="display:flex; flex-direction:column; gap:10px; margin-top:14px;">
+              <a class="soc-btn soc-yt" style="text-align:center;" href="https://www.youtube.com/@dialysis2transplant" target="_blank" rel="noopener">&#9654; YouTube · @dialysis2transplant</a>
+              <a class="soc-btn soc-ig" style="text-align:center;" href="https://www.instagram.com/dialysis2transplant/" target="_blank" rel="noopener">&#128248; Instagram · @dialysis2transplant</a>
+              <a class="soc-btn soc-gh" style="text-align:center;" href="https://github.com/manishgakhare/antigravity-short-video-skills" target="_blank" rel="noopener">&#9733; Star on GitHub</a>
+            </div>
+          </div>
         </div>
       </section>
 
       <footer>
-        <span>Built by <strong>@dialysis2transplant</strong> · MIT License</span>
-        <span>Zero API Keys · Zero Heavy MP4s · 100% Free GitHub Pages</span>
+        <span>&copy; 2026 <strong>@dialysis2transplant</strong> · Illustrated Print Series Archive · MIT License</span>
+        <span>
+          <a href="https://www.youtube.com/@dialysis2transplant" target="_blank" rel="noopener">YouTube</a> &bull;
+          <a href="https://www.instagram.com/dialysis2transplant/" target="_blank" rel="noopener">Instagram</a> &bull;
+          <a href="https://github.com/manishgakhare/antigravity-short-video-skills" target="_blank" rel="noopener">GitHub</a>
+        </span>
       </footer>
-    </div>
+    </main>
 
     <script>
-      let ALL_VIDEOS = [];
+      let LONGS = [], SHORTS = [];
+      let activeLongCat = 'ALL', activeShortCat = 'ALL';
 
       function openTab(name) {
         document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
         document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + name));
       }
 
+      function scrollShelf(id, delta) {
+        document.getElementById(id).scrollBy({ left: delta, behavior: 'smooth' });
+      }
+
       function copyText(id, btn) {
-        const txt = document.getElementById(id).textContent;
-        navigator.clipboard.writeText(txt).then(() => {
+        navigator.clipboard.writeText(document.getElementById(id).textContent).then(() => {
           const old = btn.textContent;
           btn.textContent = 'Copied!';
           setTimeout(() => btn.textContent = old, 1400);
@@ -252,49 +443,74 @@
         return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
       }
 
-      function renderVideos() {
-        const q = (document.getElementById('search').value || '').toLowerCase();
-        const tf = document.getElementById('typeFilter').value;
-        const cf = document.getElementById('catFilter').value;
-        const list = ALL_VIDEOS.filter(v => {
-          if (tf !== 'ALL' && v.type !== tf) return false;
-          if (cf !== 'ALL' && v.category !== cf) return false;
-          if (q && !(v.title || '').toLowerCase().includes(q) && !(v.category || '').toLowerCase().includes(q)) return false;
-          return true;
-        });
-        const grid = document.getElementById('vid-grid');
-        if (!list.length) {
-          grid.innerHTML = '<div style="color:#94a3b8;padding:24px;">No matching videos found.</div>';
-          return;
-        }
-        grid.innerHTML = list.map(v => `
-          <a class="vid-card" href="${esc(v.youtube_url)}" target="_blank" rel="noopener">
-            <img class="thumb" loading="lazy" src="${esc(v.thumbnail)}" alt="${esc(v.title)}" />
-            <div class="vid-body">
-              <div class="vid-tags">
-                <span class="pill ${v.type === 'Long Video' ? 'pill-long' : ''}">${esc(v.type)}</span>
-                <span class="pill">${esc(v.category)}</span>
-              </div>
-              <div class="vid-title">${esc(v.title)}</div>
-              <div class="vid-meta">Watch on YouTube &rarr;</div>
+      function cardHTML(v, isShortShelf) {
+        return `
+          <a class="print-card ${isShortShelf ? 'print-short' : ''}" href="${esc(v.youtube_url)}" target="_blank" rel="noopener">
+            <div class="thumb-wrap">
+              <img class="thumb" loading="lazy" src="${esc(v.thumbnail)}" alt="${esc(v.title)}" />
+              <span class="thumb-num">NO. ${esc(v.plate || '--')}</span>
             </div>
-          </a>
-        `).join('');
+            <div class="plate-body">
+              <span class="topic-pill" style="background:${esc(v.color || '#171512')};">${esc(v.category)}</span>
+              <div class="vid-title">${esc(v.title)}</div>
+              <div class="vid-about">${esc(v.about || '')}</div>
+              <span class="plate-link">Watch on YouTube &rarr;</span>
+            </div>
+          </a>`;
+      }
+
+      function buildChips(containerId, items, activeCat, onSelect) {
+        const counts = {};
+        items.forEach(v => counts[v.category] = (counts[v.category] || 0) + 1);
+        const cats = ['ALL', ...Object.keys(counts).sort((a, b) => counts[b] - counts[a])];
+        const el = document.getElementById(containerId);
+        el.innerHTML = cats.map(c => {
+          const lbl = c === 'ALL' ? `All Topics (${items.length})` : `${esc(c)} (${counts[c]})`;
+          const act = c === activeCat ? 'active' : '';
+          return `<button class="cat-chip ${act}" data-cat="${esc(c)}">${lbl}</button>`;
+        }).join('');
+        el.querySelectorAll('.cat-chip').forEach(btn => {
+          btn.onclick = () => onSelect(btn.dataset.cat);
+        });
+      }
+
+      function renderLong() {
+        const q = (document.getElementById('long-search').value || '').toLowerCase();
+        buildChips('long-chips', LONGS, activeLongCat, cat => { activeLongCat = cat; renderLong(); });
+        const list = LONGS.filter(v =>
+          (activeLongCat === 'ALL' || v.category === activeLongCat) &&
+          (!q || v.title.toLowerCase().includes(q) || v.category.toLowerCase().includes(q) || (v.about || '').toLowerCase().includes(q))
+        );
+        document.getElementById('long-grid').innerHTML = list.length
+          ? list.map(v => cardHTML(v, false)).join('')
+          : '<p style="color:#4a453c;">No matching long videos found.</p>';
+      }
+
+      function renderShorts() {
+        const q = (document.getElementById('short-search').value || '').toLowerCase();
+        buildChips('short-chips', SHORTS, activeShortCat, cat => { activeShortCat = cat; renderShorts(); });
+        const list = SHORTS.filter(v =>
+          (activeShortCat === 'ALL' || v.category === activeShortCat) &&
+          (!q || v.title.toLowerCase().includes(q) || v.category.toLowerCase().includes(q) || (v.about || '').toLowerCase().includes(q))
+        );
+        document.getElementById('short-grid').innerHTML = list.length
+          ? list.map(v => cardHTML(v, false)).join('')
+          : '<p style="color:#4a453c;">No matching Shorts found.</p>';
       }
 
       fetch('videos.json')
         .then(r => r.json())
         .then(data => {
-          ALL_VIDEOS = data;
-          const longs = data.filter(v => v.type === 'Long Video').length;
-          const shorts = data.filter(v => v.type === 'Short').length;
-          document.getElementById('stat-total').textContent = data.length;
-          document.getElementById('stat-long').textContent = longs;
-          document.getElementById('stat-short').textContent = shorts;
-          renderVideos();
-        })
-        .catch(() => {
-          document.getElementById('vid-grid').innerHTML = '<div style="color:#94a3b8;">Videos load automatically once hosted on GitHub Pages.</div>';
+          LONGS = data.filter(v => v.type === 'Long Video');
+          SHORTS = data.filter(v => v.type === 'Short');
+          document.getElementById('stat-long').textContent = LONGS.length;
+          document.getElementById('stat-short').textContent = SHORTS.length;
+          document.getElementById('tab-long-n').textContent = LONGS.length;
+          document.getElementById('tab-short-n').textContent = SHORTS.length;
+          document.getElementById('long-shelf').innerHTML = LONGS.slice(0, 8).map(v => cardHTML(v, false)).join('');
+          document.getElementById('short-shelf').innerHTML = SHORTS.slice(0, 14).map(v => cardHTML(v, true)).join('');
+          renderLong();
+          renderShorts();
         });
     </script>
   </body>
