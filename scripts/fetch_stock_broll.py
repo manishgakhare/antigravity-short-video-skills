@@ -43,7 +43,8 @@ def search_pixabay(query: str, per_page: int = 3):
         print("[Pixabay] Skipped — set PIXABAY_API_KEY env var.")
         return []
     url = f"https://pixabay.com/api/videos/?key={key}&q={urllib.parse.quote(query)}&per_page={max(3, per_page)}"
-    with urllib.request.urlopen(url, timeout=20) as r:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 AntigravityBroll/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
         data = json.loads(r.read().decode("utf-8"))
     results = []
     for h in data.get("hits", [])[:per_page]:
