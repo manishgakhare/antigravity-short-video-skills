@@ -8,7 +8,7 @@
 3. Push live from PowerShell:
 
 ```powershell
-cd C:\Users\Manish\Shorts\antigravity-short-video-skills
+cd antigravity-short-video-skills
 git init
 git add .
 git commit -m "Initial release: Antigravity Short Video Skills"

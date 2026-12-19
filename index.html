@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -160,10 +160,19 @@
       }
       .plate-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
       .plate-body p { font-size: 14px; color: var(--ink-soft); }
-      .plate-link {
-        margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 700;
-        color: var(--accent); text-decoration: none;
+      .card-actions {
+        margin-top: auto; padding-top: 10px;
+        display: flex; align-items: center; justify-content: space-between; gap: 8px;
       }
+      .plate-link {
+        font-size: 13px; font-weight: 700; color: var(--accent); text-decoration: none;
+      }
+      .mini-copy {
+        padding: 5px 10px; border-radius: 999px; border: 1.5px solid var(--ink);
+        background: #fde047; color: var(--ink); font-size: 11px; font-weight: 800;
+        cursor: pointer; white-space: nowrap;
+      }
+      .mini-copy:hover { background: #facc15; }
 
       /* VIDEO THUMBNAILS */
       .thumb-wrap { position: relative; border-bottom: 2px solid var(--ink); background: #111; }
@@ -259,7 +268,7 @@
         <div class="edition-box">
           <div><div class="ed-num" id="stat-long">13</div><div class="ed-lbl">Long Guides</div></div>
           <div><div class="ed-num" id="stat-short">69</div><div class="ed-lbl">Shorts</div></div>
-          <div><div class="ed-num">03</div><div class="ed-lbl">Core Skills</div></div>
+          <div><div class="ed-num">05</div><div class="ed-lbl">Core Skills</div></div>
         </div>
       </section>
 
@@ -320,16 +329,26 @@
               <span class="plate-link">Open SKILL.md &rarr;</span>
             </div>
           </a>
-          <article class="print-card">
-            <div class="plate-art" style="background:#ddd6fe;">
-              <span class="plate-no">PLATE 05 · UPLOAD</span>
-              <div class="plate-title">SEO &amp; Chapters Pack</div>
+          <a class="print-card" href="skills/long-explainer-16x9/SKILL.md">
+            <div class="plate-art" style="background:#fde68a;">
+              <span class="plate-no">PLATE 05 · 16:9</span>
+              <div class="plate-title">long-explainer-16x9</div>
             </div>
             <div class="plate-body">
-              <p>Generates YouTube chapters, searchable tags, pinned comment, and short keyword-rich Instagram Reels captions ready to paste.</p>
-              <span class="plate-link">Built for YouTube &amp; Reels</span>
+              <p>Complete 2–5 min horizontal YouTube explainer blueprint: hook, chapters, word-synced cards, Stickman PiPs &amp; SEO chapters pack.</p>
+              <span class="plate-link">Open SKILL.md &rarr;</span>
             </div>
-          </article>
+          </a>
+          <a class="print-card" href="skills/short-story-9x16/SKILL.md">
+            <div class="plate-art" style="background:#ddd6fe;">
+              <span class="plate-no">PLATE 06 · 9:16</span>
+              <div class="plate-title">short-story-9x16</div>
+            </div>
+            <div class="plate-body">
+              <p>High-retention 30–60s vertical Shorts &amp; Reels blueprint: 2s hook, safe zones, fast visual beats, 9:16 thumbnail &amp; IG caption.</p>
+              <span class="plate-link">Open SKILL.md &rarr;</span>
+            </div>
+          </a>
         </div>
 
         <div class="prompt-box">
@@ -443,20 +462,49 @@
         return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
       }
 
+      function makePrompt(v) {
+        const isLong = v.type === 'Long Video';
+        const skill = isLong ? 'long-explainer-16x9' : 'short-story-9x16';
+        const fmt = isLong ? '3-minute 16:9 YouTube explainer video' : '45-second 9:16 vertical Short / Reel';
+        return `Use ${skill}, vo-sync-highlights, and stickman-thumbnail-kit to create a ${fmt} in the "${v.category}" style (inspired by "${v.title}"), about "<YOUR OWN TOPIC>". Include denoised -14 LUFS voiceover, labeled data badges, word-synced highlights, unique B-roll, and a bold thumbnail.`;
+      }
+
+      function copyPromptBtn(btn) {
+        const txt = btn.getAttribute('data-prompt');
+        navigator.clipboard.writeText(txt).then(() => {
+          const old = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => btn.textContent = old, 1400);
+        });
+      }
+
       function cardHTML(v, isShortShelf) {
+        const skillHref = v.type === 'Long Video'
+          ? 'skills/long-explainer-16x9/SKILL.md'
+          : 'skills/short-story-9x16/SKILL.md';
         return `
-          <a class="print-card ${isShortShelf ? 'print-short' : ''}" href="${esc(v.youtube_url)}" target="_blank" rel="noopener">
-            <div class="thumb-wrap">
-              <img class="thumb" loading="lazy" src="${esc(v.thumbnail)}" alt="${esc(v.title)}" />
-              <span class="thumb-num">NO. ${esc(v.plate || '--')}</span>
-            </div>
+          <article class="print-card ${isShortShelf ? 'print-short' : ''}">
+            <a href="${esc(v.youtube_url)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+              <div class="thumb-wrap">
+                <img class="thumb" loading="lazy" src="${esc(v.thumbnail)}" alt="${esc(v.title)}" />
+                <span class="thumb-num">NO. ${esc(v.plate || '--')}</span>
+              </div>
+            </a>
             <div class="plate-body">
-              <span class="topic-pill" style="background:${esc(v.color || '#171512')};">${esc(v.category)}</span>
-              <div class="vid-title">${esc(v.title)}</div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;">
+                <span class="topic-pill" style="background:${esc(v.color || '#171512')};">${esc(v.category)}</span>
+                <a href="${skillHref}" style="font-size:11px;font-weight:700;color:#4a453c;text-decoration:underline;">SKILL.md</a>
+              </div>
+              <a href="${esc(v.youtube_url)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+                <div class="vid-title">${esc(v.title)}</div>
+              </a>
               <div class="vid-about">${esc(v.about || '')}</div>
-              <span class="plate-link">Watch on YouTube &rarr;</span>
+              <div class="card-actions">
+                <a class="plate-link" href="${esc(v.youtube_url)}" target="_blank" rel="noopener">Watch &rarr;</a>
+                <button class="mini-copy" data-prompt="${esc(makePrompt(v))}" onclick="copyPromptBtn(this)">Copy Prompt</button>
+              </div>
             </div>
-          </a>`;
+          </article>`;
       }
 
       function buildChips(containerId, items, activeCat, onSelect) {
