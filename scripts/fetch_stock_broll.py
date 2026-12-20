@@ -24,7 +24,7 @@ def search_pexels(query: str, orientation: str = "portrait", per_page: int = 3):
     if not key:
         print("[Pexels] Skipped — set PEXELS_API_KEY env var.")
         return []
-    url = f"https://api.pexels.com/videos/search?query={urllib.parse.quote(query)}&orientation={orientation}&per_page={per_page}"
+    url = f"https://api.pexels.com/v1/videos/search?query={urllib.parse.quote(query)}&orientation={orientation}&per_page={per_page}"
     req = urllib.request.Request(url, headers={"Authorization": key, "User-Agent": "AntigravityBroll/1.0"})
     with urllib.request.urlopen(req, timeout=20) as r:
         data = json.loads(r.read().decode("utf-8"))
