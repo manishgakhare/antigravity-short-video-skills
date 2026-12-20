@@ -10,6 +10,7 @@ Usage:
     python scripts/fetch_media_extras.py icon lucide:sparkles
     python scripts/fetch_media_extras.py polyhaven hdris studio
     python scripts/fetch_media_extras.py coverr "medical lab" 3
+    python scripts/fetch_media_extras.py unsplash "minimal desk" 3
 """
 
 import json
@@ -68,9 +69,36 @@ def search_coverr(query: str, limit: int = 3):
     ]
 
 
+def search_unsplash(query: str, limit: int = 3):
+    key = os.environ.get("UNSPLASH_ACCESS_KEY")
+    if not key:
+        raise RuntimeError("Set UNSPLASH_ACCESS_KEY environment variable first.")
+    url = f"https://api.unsplash.com/search/photos?query={urllib.parse.quote(query)}&per_page={limit}"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "Authorization": f"Client-ID {key}",
+            "User-Agent": "AntigravityMedia/1.0",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    return [
+        {
+            "id": p.get("id"),
+            "alt": p.get("alt_description"),
+            "author": (p.get("user") or {}).get("name"),
+            "url": (p.get("urls") or {}).get("regular"),
+            "width": p.get("width"),
+            "height": p.get("height"),
+        }
+        for p in (data.get("results") or [])[:limit]
+    ]
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("Usage: icon <prefix:name> | polyhaven <hdris|textures|models> [query] | coverr <query> [limit]")
+        print("Usage: icon <prefix:name> | polyhaven <hdris|textures|models> [query] | coverr <query> [limit] | unsplash <query> [limit]")
         sys.exit(1)
     mode = sys.argv[1].lower()
     if mode == "icon":
@@ -83,6 +111,10 @@ if __name__ == "__main__":
         q = sys.argv[2] if len(sys.argv) > 2 else "technology"
         n = int(sys.argv[3]) if len(sys.argv) > 3 else 3
         print(json.dumps(search_coverr(q, n), indent=2))
+    elif mode == "unsplash":
+        q = sys.argv[2] if len(sys.argv) > 2 else "minimal workspace"
+        n = int(sys.argv[3]) if len(sys.argv) > 3 else 3
+        print(json.dumps(search_unsplash(q, n), indent=2))
     else:
         print(f"Unknown mode: {mode}")
         sys.exit(1)
